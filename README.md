@@ -179,4 +179,5 @@ Feedstock Maintainers
 =====================
 
 * [@MarkusJungQC](https://github.com/MarkusJungQC/)
+* [@ytausch](https://github.com/ytausch/)
 
